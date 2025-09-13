@@ -1,0 +1,80 @@
+<resources>
+    <string name="app_name">دفتر الأستاذ</string>
+    <string name="history">التاريخ</string>
+    <string name="geo">الجغرافيا</string>
+    <string name="level">المستوى</string>
+    <string name="stream">الشعبة</string>
+    <string name="class_">القسم</string>
+    <string name="subject">المادة</string>
+    <string name="unit">الوحدة التعليمية</string>
+    <string name="situation">الوضعية التعلمية</string>
+    <string name="activity">النشاط</string>
+    <string name="date">التاريخ</string>
+    <string name="time">الوقت</string>
+    <string name="save">حفظ الحصة</string>
+    <string name="cancel">إلغاء</string>
+    <string name="Class_record">سجل الحصص</string>
+    <string name="add_session">إضافة حصة</string>
+    <string name="class_info">معلومات القسم</string>
+    <string name="lesson_content">محتوى الدرس</string>
+    <string name="no_sessions">لا توجد أي حصص حاليًا</string>
+    <string name="no_sessions_hint">اضغط زر + لإضافة أوّل حصة</string>
+    <string name="deleted_session">تم حذف الحصة</string>
+    <string name="undo">تراجع</string>
+    <string name="action_help_title">تعليمات الاستعمال</string>
+    <string name="action_about_title">حول التطبيق</string>
+    <!-- About -->
+    <string name="about_description">
+        دفتر الأستاذ للتاريخ والجغرافيا: تطبيق يساعدك على تسجيل الحصص اليومية بسرعة وموثوقية.
+        اختر المستوى والشعبة والقسم من قوائم جاهزة، ثم اختر المادة والوحدة والوضعية، وحدّد الفترة الزمنية (ساعة).
+        يعرض التطبيق السجل مجمّعًا حسب الأيام وبالترتيب الزمني داخل كل يوم.
+    </string>
+    <string name="about_developer">المطوّر: (نصيري سفيان)</string>
+    <string name="about_contact">التواصل: (snessiri@gmail.com)</string>
+    <string name="about_app_title">حول التطبيق</string>
+    <string name="about_version">الإصدار: 1.0</string>
+    <string name="about_rights">© جميع الحقوق محفوظة. هذا التطبيق للاستخدام التعليمي.</string>
+
+    <!-- Help -->
+    <string name="help_intro">
+        يهدف هذا التطبيق إلى تسهيل تدوين حصص التاريخ والجغرافيا وتنظيمها. يعتمد قوائم جاهزة للمستوى والشعبة والقسم،
+        ووحدات/وضعيات تتغيّر تلقائيًا حسب المستوى والمادة، مع فترات زمنية محدّدة (08–12، 14–18).
+    </string>
+
+    <string name="help_add_session">
+        • لإضافة حصّة: اضغط زر (+) في شاشة السجل.\n
+        • اختر التاريخ.\n
+        • اختر الفترة الزمنية (ساعة واحدة) من القائمة.\n
+        • اختر المستوى ← ستتغيّر الشعب/الأقسام تلقائيًا.\n
+        • اختر الشعبة ثم القسم.\n
+        • اختر المادة (تاريخ/جغرافيا).\n
+        • اختر حالة الحصة: عادية، غياب الأستاذ، أو غياب التلاميذ.\n
+        • إذا كانت عادية: أكمل اختيار الوحدة والوضعية واكتب النشاط ثم احفظ.\n
+        • إذا كانت غياب: سيكتفي التطبيق بحفظ معلومات القسم والمادة، وسيتم إخفاء باقي الحقول تلقائيًا.
+    </string>
+
+    <string name="help_edit_session">
+        • لتعديل حصّة: اضغط على أي حصّة من السجل.\n
+        • عدّل أي حقل (التاريخ، الفترة، المستوى…).\n
+        • يمكنك تغيير حالة الحصة من "عادية" إلى "غياب" أو العكس، وستتحدّث القوائم التابعة تلقائيًا.\n
+        • اضغط حفظ.
+    </string>
+
+    <string name="help_delete_session">
+        • للحذف السريع: اسحب بطاقة الحصّة يمينًا أو يسارًا في شاشة السجل. يظهر زر تراجع لإلغاء الحذف.\n
+        • لا يمكن حذف عناوين الأيام؛ فهي تُضاف تلقائيًا عند وجود حصص في ذلك اليوم.
+    </string>
+
+    <string name="help_groups">
+        • يُرتّب السجل تصاعديًا: حسب اليوم ثم الفترة (08:00، 09:00… 17:00).\n
+        • يظهر عنوان صغير لتاريخ كل يوم، وتحتَهُ حصص اليوم مرتّبة زمنيًا.\n
+        • عند إضافة حصص ليوم جديد، يُضاف عنوان اليوم تلقائيًا.
+    </string>
+    <string name="help_tips">
+        • لو ظهرت القوائم فارغة، اختر المستوى/المادة أولًا ليتم تحميل الخيارات التابعة.\n
+    </string>
+    <string name="session_status">حالة الحصة</string>
+    <string name="status_normal">عادية</string>
+    <string name="status_teacher_absence">غياب الأستاذ</string>
+    <string name="status_student_absence">غياب التلاميذ</string>
+</resources>
